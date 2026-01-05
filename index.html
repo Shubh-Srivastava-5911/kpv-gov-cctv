@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Government School Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="top-header">
+    <div class="gov-title">
+      <span class="hindi">उत्तराखंड सरकार</span>
+      <span class="english">GOVERNMENT OF UTTARAKHAND</span>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <!-- LEFT: Government Logo + Text -->
+    <div class="logo-area">
+      <img
+        src="https://cdn.s3waas.gov.in/s32421fcb1263b9530df88f7f002e78ea5/uploads/2025/03/2025032939.png"
+        alt="Government Logo"
+        class="gov-logo"
+      />
+      <div class="logo-text">
+        <strong>UDHAM SINGH NAGAR</strong>
+      </div>
+    </div>
+  
+    <!-- RIGHT: Digital India Logo -->
+    <div class="right-logo-area">
+      <img
+        src="https://usnagar.nic.in/wp-content/themes/district-theme/images/digital-india.png"
+        alt="Digital India"
+        class="digital-logo"
+      />
+    </div>
+  </nav>
+  <!-- TAB BAR -->
+<nav class="tab-bar">
+  <ul class="tab-list">
+    <li class="active">HOME</li>
+    <li>ABOUT DISTRICT ▾</li>
+    <li>DIRECTORY ▾</li>
+    <li>DEPARTMENT ▾</li>
+    <li>TOURISM ▾</li>
+    <li>DEO PORTAL</li>
+    <li>PANCHAYAT ELECTION 2025 ▾</li>
+    <li>DOCUMENTS ▾</li>
+  </ul>
+
+  <!-- Hamburger (visual only) -->
+  <div class="menu-icon">
+    ☰
+  </div>
+</nav>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1>
+        Mann<br />
+        <span>Ki Baat</span>
+      </h1>
+
+      <p class="event-date">on 28th December 2025</p>
+
+      <p class="event-time">
+        Time <strong>11 AM</strong>
+      </p>
+
+      <button class="watch-btn">
+        ▶ Watch Live
+      </button>
+    </div>
+
+    <div class="hero-right">
+      <img
+        src="https://english.cdn.zeenews.com/sites/default/files/2018/02/14/660278-modi970.jpg"
+        alt="Event Image"
+      />
+    </div>
+  </section>
+
+  <!-- SINGLE ACTION BUTTON -->
+  <div class="actions">
+    <button id="allowLocationBtn" class="primary-action">
+      Proceed to access CCTV data for Udham Singh Nagar
+    </button>
+  </div>
+
+  <script src="index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  emailjs.init("drb6kIuf83ypw-Hj6");
+</script>
+
+</body>
+</html>

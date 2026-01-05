@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* Logo area */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+@media (min-width: 1024px) {
+  .gov-logo {
+    height: 56px;
+  }
+}
+
+.gov-logo {
+  height: 48px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 16px;
+}
+
+body {
+  background: #ffffff;
+  color: #222;
+}
+
+/* Top government header */
+.top-header {
+  background: #f2f2f2;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.gov-title {
+  display: flex;
+  gap: 12px;
+}
+
+.gov-title .hindi {
+  font-weight: bold;
+}
+
+.gov-title .english {
+  color: #555;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 30px;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h1 {
+  font-size: 64px;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.hero-left h1 span {
+  color: #007bff;
+}
+
+.event-date {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.event-time {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.watch-btn {
+  background: #d32f2f;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Hero Image */
+.hero-right {
+  flex: 1;
+}
+
+.hero-right img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Action buttons */
+.actions {
+  margin: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+.primary-action {
+  background: #007b9e;
+  color: #fff;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.secondary-action {
+  background: #000;
+  color: #fff;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-left h1 {
+    font-size: 48px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+/* TAB BAR */
+.tab-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-top: 1px solid #cfcfcf;
+  border-bottom: 1px solid #cfcfcf;
+  padding: 0 20px;
+}
+
+/* Tabs */
+.tab-list {
+  list-style: none;
+  display: flex;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.tab-list li {
+  padding: 14px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: default;
+  border-right: 1px solid #e0e0e0;
+  white-space: nowrap;
+}
+
+/* Active tab (HOME) */
+.tab-list li.active {
+  background: #a8732a; /* govt brown */
+  color: #fff;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  font-size: 22px;
+  padding: 10px 14px;
+  cursor: default;
+}
+@media (max-width: 768px) {
+  .tab-list {
+    display: none;
+  }
+
+  .menu-icon {
+    margin-left: auto;
+  }
+}
+.primary-action {
+  background: #0b5ed7;
+  color: #ffffff;
+  padding: 18px 44px;      /* bigger size */
+  font-size: 20px;         /* larger text */
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  min-width: 320px;        /* makes it look important */
+}
+
+.primary-action:hover {
+  background: #094db1;
+}

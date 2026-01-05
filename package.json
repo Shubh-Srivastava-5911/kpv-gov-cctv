@@ -1,0 +1,11 @@
+{
+  "name": "js-mdgrx1",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@popperjs/core": "2.11.8",
+    "bootstrap": "5.3.2",
+    "emailjs-com": "^3.2.0",
+    "jszip": "3.10.0"
+  }
+}
